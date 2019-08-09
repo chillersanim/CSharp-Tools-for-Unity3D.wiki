@@ -1,5 +1,3 @@
-# Pipeline
-
 The pipeline framework offers functionality to pipeline a workload efficiently.  
 It offers some specialized pipeline modules for commonly used tasks.  
 To keep the application responsive, it works in multiple bursts, between which it pauses the calculation.
