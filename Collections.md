@@ -1,10 +1,4 @@
-# Unity Collections
-### What is the Unity Collections repo  
-The Unity Collection repo contains some useful collections I've made for myself and wanted to share.  
-Here is an overview over the supported collections.
-
-**_I DO NOT GUARANTEE THE CORRECTNESS OF THE CODE, USE ON YOUR OWN RISK!_**  
-The code was hand tested and used in some project, but I haven't thoroughly tested it. 
+There are a few useful collections available.
 
 ### Spatial3DTree  
 A generic collection that offers an efficient point lookup in 3D space using a custom octree implementation.  
