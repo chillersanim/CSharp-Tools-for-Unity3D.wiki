@@ -2,4 +2,7 @@
 * [Core](https://github.com/chillersanim/CSharp-Tools-for-Unity3D/wiki/Core)  
   * [Math3D](https://github.com/chillersanim/CSharp-Tools-for-Unity3D/wiki/Math3D)  
 * [Collections](https://github.com/chillersanim/CSharp-Tools-for-Unity3D/wiki/Collections)  
+  * [Spatial 3D tree](https://github.com/chillersanim/CSharp-Tools-for-Unity3D/wiki/Spatial-3D-tree)
+  * [Observable collection mapper](https://github.com/chillersanim/CSharp-Tools-for-Unity3D/wiki/Observable-collection-mapper)
+  * [Observable filtered collection](https://github.com/chillersanim/CSharp-Tools-for-Unity3D/wiki/Observable-filtered-collection)
 * [Pipeline](https://github.com/chillersanim/CSharp-Tools-for-Unity3D/wiki/Pipeline)
