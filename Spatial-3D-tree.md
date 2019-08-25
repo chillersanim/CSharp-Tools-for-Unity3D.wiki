@@ -1,4 +1,3 @@
-# Spatial3DTree  
 A generic collection that offers an efficient point lookup in 3D space using a custom octree implementation.  
 
 The Spatial3DTree implements a self-regulating [Octree](https://en.wikipedia.org/wiki/Octree).  
