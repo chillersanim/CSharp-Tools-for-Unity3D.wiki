@@ -1,4 +1,3 @@
-# ObservableCollectionMapper  
 The observable collection mapper is used to get an automatically mapped list from a base list.  
 For that, a base list and a mapping function needs to be provided.
 
