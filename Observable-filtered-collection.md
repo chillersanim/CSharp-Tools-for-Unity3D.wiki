@@ -1,4 +1,3 @@
-# ObservableFilteredCollection  
 The observable filtered collection is used to get an automatically filtered list from a base list.  
 It works gives access to the same items as in the base list, but only those that match the filter.  
 For that a base list and a filter function needs to be provided.  
