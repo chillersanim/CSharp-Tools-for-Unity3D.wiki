@@ -2,9 +2,9 @@ Welcome to the UnityTools wiki!
 
 ## Table of content
 
-### Collections  
+### [Collections](https://github.com/chillersanim/CSharp-Tools-for-Unity3D/wiki/Collections)  
 *Various collections and collection modifiers.* </summary>
- - AvlTree
+ - [AvlTree](https://github.com/chillersanim/CSharp-Tools-for-Unity3D/wiki/AvlTree)
  - CollectionMapper
  - EnumerableMapper
  - Graph
@@ -12,13 +12,13 @@ Welcome to the UnityTools wiki!
  - IPoint3DCollection
  - ISphere3DCollection
  - ListMapper
- - ObservableCollectionMapper
- - ObservableFilteredCollection
+ - [ObservableCollectionMapper](https://github.com/chillersanim/CSharp-Tools-for-Unity3D/wiki/Observable-collection-mapper)
+ - [ObservableFilteredCollection](https://github.com/chillersanim/CSharp-Tools-for-Unity3D/wiki/Observable-filtered-collection)
  - PointOctree
  - Simple3DBoundsCollection
  - Simple3DCollection
  - Simple3DSphereCollection
- - Spatial3DTree
+ - [Spatial3DTree](https://github.com/chillersanim/CSharp-Tools-for-Unity3D/wiki/Spatial-3D-tree)
 
 ### Components  
 *Some mono behaviors that provide commonly required functionality.* 
@@ -26,7 +26,7 @@ Welcome to the UnityTools wiki!
  - MainThreadDispatch
  - SingletonBehavior
 
-### Core  
+### [Core](https://github.com/chillersanim/CSharp-Tools-for-Unity3D/wiki/Core)  
 *The core of the library, provides a wide range of commonly used tools.  
 The classes below are categorized in different sub-folders, however they all share the same namespace: "Unity_Tools.Core"*
 
@@ -97,7 +97,7 @@ The classes below are categorized in different sub-folders, however they all sha
     - CameraUtil
     - CollectionUtil
     - CommonUtil
-    - Math3D
+    - [Math3D](https://github.com/chillersanim/CSharp-Tools-for-Unity3D/wiki/Math3D)
     - MeshUtil
     - NumericsUtil
     - PolygonUtil
@@ -105,7 +105,7 @@ The classes below are categorized in different sub-folders, however they all sha
     - UnityObjectUtil
     - VectorUtil  
 
-### Pipeline  
+### [Pipeline](https://github.com/chillersanim/CSharp-Tools-for-Unity3D/wiki/Pipeline)  
 *Provides a flexible pipeline that allows you to efficiently pipeline work.*  
  - IItemReciver
  - IPipelineNode
