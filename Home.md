@@ -14,7 +14,7 @@ Welcome to the UnityTools wiki!
  - ListMapper
  - [ObservableCollectionMapper](https://github.com/chillersanim/CSharp-Tools-for-Unity3D/wiki/Observable-collection-mapper)
  - [ObservableFilteredCollection](https://github.com/chillersanim/CSharp-Tools-for-Unity3D/wiki/Observable-filtered-collection)
- - PointOctree
+ - [PointOctree](https://github.com/chillersanim/CSharp-Tools-for-Unity3D/wiki/PointOctree)
  - Simple3DBoundsCollection
  - Simple3DCollection
  - Simple3DSphereCollection
