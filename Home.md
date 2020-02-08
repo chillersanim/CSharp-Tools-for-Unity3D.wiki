@@ -23,7 +23,6 @@ Welcome to the UnityTools wiki!
 ### Components  
 *Some mono behaviors that provide commonly required functionality.* 
  - CallProvider
- - MainThreadDispatch
  - SingletonBehavior
 
 ### [Core](https://github.com/chillersanim/CSharp-Tools-for-Unity3D/wiki/Core)  
@@ -34,6 +33,7 @@ The classes below are categorized in different sub-folders, however they all sha
   *Contains classes that don't belong anywhere else.*  
     - CallController
     - Interval  
+    - [MainThreadDispatch](https://github.com/chillersanim/CSharp-Tools-for-Unity3D/wiki/MainThreadDispatch)
   
   - **Interfaces/**  
   *Contains all interfaces of the core namespace.*
