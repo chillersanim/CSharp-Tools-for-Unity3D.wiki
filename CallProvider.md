@@ -53,11 +53,11 @@ The OnGizmos callback only works when the gizmos is enabled for the CallProvider
  - `AddPeriodicUpdateListener(Action) : void`  
  *Adds a listener to the PeriodicUpdate callback list.*
  - `AddUpdateListener(Action) : void`  
- *Adds a listener to the on Update callback list.*
+ *Adds a listener to the Update callback list.*
  - `RemoveEditorOnlyUpdateListener(Action) : void`  
  *Removes a listener from the EditorOnlyUpdate callback list.*
  - `RemoveFixedUpdateListener(Action) : void`  
- *Removes a listener from the on FixedUpdate callback list.*
+ *Removes a listener from the FixedUpdate callback list.*
  - `RemoveOnGizmosListener(Action) : void`  
  *Removes a listener from the OnGizmos callback list.*
  - `RemoveOnGuiListener(Action) : void`  
@@ -65,7 +65,7 @@ The OnGizmos callback only works when the gizmos is enabled for the CallProvider
  - `RemovePeriodicUpdateListener(Action) : void`  
  *Removes a listener from the PeriodicUpdate callback list.*
  - `RemoveUpdateListener(Action) : void`  
- *Removes a listener from the on Update callback list.*
+ *Removes a listener from the Update callback list.*
 
 ## Thread safety  
 The CallProvider is not thread safe and is intended to only be used from the main thread.
