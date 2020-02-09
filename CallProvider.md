@@ -26,8 +26,10 @@ Static methods handle the instance access check internally and are guaranteed to
 ### Periodic Update
 If a behavior needs Update callbacks, but doesn't need the call to happen in every frame, it is advised to use the PeriodicUpdate instead.  
 The PeriodicUpdate has an allocated time for invoking calls, and spreads out the invocation over multiple frames if needed.  
+
 Subscribed listeners will be called one after another, until the allocated time frame defined by **CallProvider.MaxPeriodicUpdateDuration** is used up, or all listeners have been called in the same frame.  
 In the next frame, the invocation will continue where it was paused.  
+
 It is guaranteed that a listener will be called at most once per frame.
 
 ### Editor
@@ -37,33 +39,33 @@ The OnGizmos callback only works when the gizmos is enabled for the CallProvider
 
 ## Properties
  - `MaxPeriodicUpdateDuration : float`  
- *Gets or sets a value defining how much time is allocated per periodic update segment for invocations, in seconds.*
+ *Gets or sets a value defining how much time is allocated per Update for PeriodicUpdate invocations, in seconds.*
 
 ## Methods
  - `AddEditorOnlyUpdateListener(Action) : void`  
- *Adds a listener to the on editor only update callback list.*
+ *Adds a listener to the EditorOnlyUpdate callback list.*
  - `AddFixedUpdateListener(Action) : void`  
- *Adds a listener to the on fixed update callback list.*
+ *Adds a listener to the FixedUpdate callback list.*
  - `AddOnGizmosListener(Action) : void`  
- *Adds a listener to the on draw gizmos callback list.*
+ *Adds a listener to the OnGizmos callback list.*
  - `AddOnGuiListener(Action) : void`  
- *Adds a listener to the on draw gui callback list.*
+ *Adds a listener to the OnGui callback list.*
  - `AddPeriodicUpdateListener(Action) : void`  
- *Adds a listener to the periodic update callback list.*
+ *Adds a listener to the PeriodicUpdate callback list.*
  - `AddUpdateListener(Action) : void`  
- *Adds a listener to the on update callback list.*
+ *Adds a listener to the on Update callback list.*
  - `RemoveEditorOnlyUpdateListener(Action) : void`  
- *Removes a listener from the on editor only update callback list.*
+ *Removes a listener from the EditorOnlyUpdate callback list.*
  - `RemoveFixedUpdateListener(Action) : void`  
- *Removes a listener from the on fixed update callback list.*
+ *Removes a listener from the on FixedUpdate callback list.*
  - `RemoveOnGizmosListener(Action) : void`  
- *Removes a listener from the on draw gizmos callback list.*
+ *Removes a listener from the OnGizmos callback list.*
  - `RemoveOnGuiListener(Action) : void`  
- *Removes a listener from the on draw gui callback list.*
+ *Removes a listener from the OnGui callback list.*
  - `RemovePeriodicUpdateListener(Action) : void`  
- *Removes a listener from the periodic update callback list.*
+ *Removes a listener from the PeriodicUpdate callback list.*
  - `RemoveUpdateListener(Action) : void`  
- *Removes a listener from the on update callback list.*
+ *Removes a listener from the on Update callback list.*
 
 ## Thread safety  
 The CallProvider is not thread safe and is intended to only be used from the main thread.
