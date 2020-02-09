@@ -1,7 +1,7 @@
 # CallProvider
 ###### Namespace: Unity_Tools.Components
 
-Provides global callbacks for various situations, such as update, fixed update, on gui and others.
+Provides global callbacks for various situations, such as Update, FixedUpdate, OnGui and others.  
 Allows for dynamic subscription of calls on demand in-game and in-editor.
 
 ```c#
@@ -11,28 +11,29 @@ public sealed class CallProvider :
 ```
 ## Remarks  
 ### Performance
-Callbacks are optimized for performance and little overhead.  
-No reflection is being used, which makes the calls in general faster than default Unity update or fixed update methods.
+The callback mechanism is optimized for performance and little overhead, even with many listeners.  
+If you have multiple listeners and need more performance, consider using the **PeriodicUpdate** over the **Update** callback.  
 
 ### Singleton Behavior
 CallProvider inherits from SingletonBehavior.  
-Duo to Unitys handling of object destruction in the editor, it cannot be guaranteed that the Instance is accessible when the in-editor game is shutting down.  
+Duo to Unitys handling of object destruction in the editor, it cannot be guaranteed that the Instance is accessible while the editor game is shutting down.  
 
-Before calling Instance methods, you need to make sure that the Instance is accessible, by checking **CallProvider.CanAccessInstance**.  
-Otherwise calls might lead to null reference exceptions.  
+Before calling Instance methods, you need to make sure that the Instance can be accessed, by checking **CallProvider.CanAccessInstance**.  
+Otherwise calls might lead to InvalidOperationExceptions.
 
-Static methods are guaranteed to work, however their calls won't have any effect when the Instance is no longer available.
+Static methods handle the instance access check internally and are guaranteed to work.
 
 ### Periodic Update
-The periodic update subscription is for components that don't rely on constant call frequency.  
-When subscribing to the periodic update callback, the subscribed listener will be called irregularly.  
-Subscribed listeners will be called one after another, until the allocated time frame is used up.  
-In the next frame, the calls will continue where they left of.  
-It is guaranteed that a listener won't be called multiple times per frame, even if the allocated time frame is long enough.
+If a behavior needs Update callbacks, but doesn't need the call to happen in every frame, it is advised to use the PeriodicUpdate instead.  
+The PeriodicUpdate has an allocated time for invoking calls, and spreads out the invocation over multiple frames if needed.  
+Subscribed listeners will be called one after another, until the allocated time frame defined by **CallProvider.MaxPeriodicUpdateDuration** is used up, or all listeners have been called in the same frame.  
+In the next frame, the invocation will continue where it was paused.  
+It is guaranteed that a listener will be called at most once per frame.
 
 ### Editor
 Callbacks work in the editor as well.  
-The update and fixed update callback will use the Application.Tick callback, leading to a frequent callback behavoir.
+In the editor (not game), the Update, EditorOnlyUpdate, FixedUpdate and PeriodicUpdate callback will use the Application.Tick, leading to a consistent callback frequency.  
+The OnGizmos callback only works when the gizmos is enabled for the CallProvider.
 
 ## Properties
  - `MaxPeriodicUpdateDuration : float`  
