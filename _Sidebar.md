@@ -7,6 +7,7 @@
   * [Spatial 3D tree](https://github.com/chillersanim/CSharp-Tools-for-Unity3D/wiki/Spatial-3D-tree)
 * Components
   * [CallProvider](https://github.com/chillersanim/CSharp-Tools-for-Unity3D/wiki/CallProvider)
+  * [SingletonBehavior](https://github.com/chillersanim/CSharp-Tools-for-Unity3D/wiki/SingletonBehavior)
 * [Core](https://github.com/chillersanim/CSharp-Tools-for-Unity3D/wiki/Core)  
   * Common
     * [MainThreadDispatch](https://github.com/chillersanim/CSharp-Tools-for-Unity3D/wiki/MainThreadDispatch)
