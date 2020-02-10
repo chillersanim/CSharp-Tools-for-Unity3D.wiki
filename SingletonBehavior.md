@@ -1,7 +1,7 @@
-# SingletonBehavior
+# SingletonBehaviour
 ###### Namespace: Unity_Tools.Components
 
-Base class for MonoBehaviors that needs to implement the singleton pattern.
+Base class for MonoBehaviours that needs to implement the singleton pattern.
 
 ```c#
 [InitializeOnLoad]
@@ -63,7 +63,7 @@ public class ScoreManager : SingletonBehaviour<ScoreManager>
 
 ## Remarks  
 ### Instance
-Classes descending from SingletonBehavior have a static **Instance** property providing a reference to the only existing instance of that class.  
+Classes descending from SingletonBehaviour have a static **Instance** property providing a reference to the only existing instance of that class.  
 This property is guaranteed to return a valid instance, unless **CanAccessInstance** returns false.   
 If no instance exists, a new instance will be created.
 
@@ -89,20 +89,20 @@ While many singletons can be represented using a static class, there are a few k
  - Editor  
  *When starting and stopping games in the editor, Unity sometimes does not reload the assemblies.  
  In this case, static fields and properties will retain their old state, leading to undefined behavior.  
- However, MonoBehavior instances will be properly reloaded, ensuring that SingletonBehaviors have a clean state.*
+ However, MonoBehaviour instances will be properly reloaded, ensuring that SingletonBehaviours have a clean state.*
 
  - Scenes  
  *It is possible to have individual singleton instance in individual scenes.  
  This is useful, if you need to load a specific state for some scenes.  
- Unless you load multiple scenes at once, the SingletonBehavior works out of the box with this setup.  
+ Unless you load multiple scenes at once, the SingletonBehaviour works out of the box with this setup.  
  On the other hand, a static class doesn't know about scenes and needs to be initialized manually.*
 
 ### Implementing the singleton pattern
-If you have decided that a class needs to implement the singleton pattern, there are a few points to consider.
- - SingletonBehavior is generic and requires you to provide the type of the deriving class as parameter. (See example)
- - Only use instance fields and properties for storage, use static properties only to access instance fields
- - You can override OnEnable, OnDestroy and OnApplicationQuit, however you must also forward the call to the base implementation using `base.[MethodName]`.
- - It is good practice to provide static properties and methods to access common functionality, as it removes the need to use the Instance property outside the class.
+If you have determined that a class needs to implement the singleton pattern, there are a few points to consider.
+ - SingletonBehaviour is generic and requires you to provide the type of the deriving class as parameter. (See *Example*)
+ - Only use instance fields and properties for storage, use static properties only to access instance fields. (See *Static vs Singleton*)
+ - You can override OnEnable, OnDestroy and OnApplicationQuit, however you must also forward the call to the base implementation using `base.[MethodName]`. (See *Example*)
+ - It is good practice to provide static properties and methods to access common functionality, as it removes the need to use the Instance property outside the class. (See *Example*)
 
 ## Properties
  - `CanAccessInstance`  
@@ -119,5 +119,5 @@ If you have decided that a class needs to implement the singleton pattern, there
  *Called when the instance is being enabled..*
 
 ## Thread safety  
-The SingletonBehavior inherits from MonoBehavior.  
-Like all MonoBehaviors, the SingletonBehavior should only be accessed by the main thread.
+The SingletonBehaviour inherits from MonoBehaviour.  
+Like all MonoBehaviours, the SingletonBehaviour should only be accessed by the main thread.
