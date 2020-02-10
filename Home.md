@@ -23,7 +23,7 @@ Welcome to the UnityTools wiki!
 ### Components  
 *Some mono behaviors that provide commonly required functionality.* 
  - [CallProvider](https://github.com/chillersanim/CSharp-Tools-for-Unity3D/wiki/CallProvider)
- - SingletonBehavior
+ - [SingletonBehavior](https://github.com/chillersanim/CSharp-Tools-for-Unity3D/wiki/SingletonBehavior)
 
 ### [Core](https://github.com/chillersanim/CSharp-Tools-for-Unity3D/wiki/Core)  
 *The core of the library, provides a wide range of commonly used tools.  
